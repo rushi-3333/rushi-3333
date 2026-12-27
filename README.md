@@ -1,10 +1,16 @@
 ![Rushi Manala — Full-stack development and applied AI, Hyderabad](./banner.svg)
 
-**[Portfolio](https://rushi-3333.github.io/Rushi-Protfolio/) · [LinkedIn](https://www.linkedin.com/in/rushendra-smkm/) · [All repositories](https://github.com/rushi-3333?tab=repositories)**
+**[Try 11 project demos](https://rushi-3333.github.io/Rushi-Protfolio/demos/) · [Portfolio](https://rushi-3333.github.io/Rushi-Protfolio/) · [LinkedIn](https://www.linkedin.com/in/rushendra-smkm/) · [All repositories](https://github.com/rushi-3333?tab=repositories)**
 
 I’m Rushi, a Computer Science student at CMR Engineering College, graduating in **June 2027**. I use Java for problem solving, React and Node.js for web apps, and Python for search and ranking.
 
 **Open to software engineering internships** in Hyderabad, Bengaluru and remote teams across India.
+
+## Try a project
+
+[Compare offers](https://rushi-3333.github.io/Rushi-Protfolio/demos/astrae/) · [Practice an interview](https://rushi-3333.github.io/Rushi-Protfolio/demos/interview/) · [Take a 90-second quiz](https://rushi-3333.github.io/Rushi-Protfolio/demos/exam/)
+
+These browser samples use local data. Each project below links to the full implementation.
 
 ## Start with a question
 
