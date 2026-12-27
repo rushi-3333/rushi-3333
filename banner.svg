@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 178" role="img" aria-labelledby="title">
+<title id="title">Rushi Manala · Full-stack development and applied AI</title>
+<rect width="900" height="178" rx="18" fill="#0c2135"/>
+<g fill="none" stroke="#3ed9be" stroke-width="2">
+<path d="M544 122h64l62-62h52l33 33h145M544 97h54l62-62h73l33 33h134" opacity=".55"/>
+<path d="M544 148h96l62-62h14l33 33h151" opacity=".25"/>
+<path d="M604 0v43l86 86h69l49-49V0" stroke="#9baeff" opacity=".8"/>
+<g fill="#0c2135" stroke-width="4"><circle cx="608" cy="122" r="6"/><circle cx="722" cy="60" r="6"/><circle cx="808" cy="68" r="6"/><circle cx="690" cy="129" r="6" stroke="#9baeff"/></g>
+</g>
+<g font-family="Verdana, sans-serif">
+<text x="38" y="42" font-size="15" fill="#6de7d3" letter-spacing="3">HYDERABAD  /  INDIA</text>
+<text x="35" y="102" font-size="54" font-weight="700" fill="#fff">Rushi Manala</text>
+<text x="39" y="143" font-size="22" fill="#c4d6ed">Full-stack development &amp; applied AI</text>
+</g></svg>

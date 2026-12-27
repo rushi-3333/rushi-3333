@@ -1,22 +1,23 @@
-# Hi, I’m Rushi Manala
-
-I build web apps that help people make decisions, from comparing offers to figuring out what to practice before an interview.
+![Rushi Manala — Full-stack development and applied AI, Hyderabad](./banner.svg)
 
 **[Portfolio](https://rushi-3333.github.io/Rushi-Protfolio/) · [LinkedIn](https://www.linkedin.com/in/rushendra-smkm/) · [All repositories](https://github.com/rushi-3333?tab=repositories)**
 
-## Selected projects
+I’m Rushi, a Computer Science student at CMR Engineering College, graduating in **June 2027**. I use Java for problem solving, React and Node.js for web apps, and Python for search and ranking.
 
-| Project | What you can do | Built with |
+**Open to software engineering internships** in Hyderabad, Bengaluru and remote teams across India.
+
+## Start with a question
+
+| What I wanted to solve | Project | Where to look in the code |
 | --- | --- | --- |
-| [DocuMind](https://github.com/rushi-3333/DocuMind) | Ask questions about a PDF. The app finds relevant passages before generating an answer. | FastAPI, Qdrant, Gemini |
-| [ASTRAE](https://github.com/rushi-3333/astraee) | Compare prices and coupons for rides, food and shopping in one search. | Python, Django |
-| [AI Mock Interview Coach](https://github.com/rushi-3333/AI-INTERVIEW) | Review a résumé, practice interview questions and revisit feedback in a report. | React, Vite, Tailwind CSS |
-| [Alunite](https://github.com/rushi-3333/Alunite) | Find alumni and manage campus events through role-specific dashboards. | TypeScript, React, TanStack Query |
+| How can a candidate practice for a specific role? | [AI Interview Coach](https://github.com/rushi-3333/AI-INTERVIEW) | [Interview API](https://github.com/rushi-3333/AI-INTERVIEW/blob/main/api/interview.js) · React and JavaScript |
+| Which offer is best after coupons? | [ASTRAE](https://github.com/rushi-3333/astraee) | [Scoring rules](https://github.com/rushi-3333/astraee/blob/main/App/ASTRAEUser/services/astrae_score_service.py) · Django |
+| How can an answer point back to a PDF? | [DocuMind](https://github.com/rushi-3333/DocuMind) | [Retrieval pipeline](https://github.com/rushi-3333/DocuMind/blob/main/backend/rag_pipeline.py) · FastAPI and Qdrant |
+| Who should manage a new booking? | [Mov-Ment](https://github.com/rushi-3333/mov-ment) | [Manager assignment](https://github.com/rushi-3333/mov-ment/blob/main/server/services/autoAssign.js) · Node.js and MongoDB |
+| How do we grade a timed exam on the server? | [Cloud Exam System](https://github.com/rushi-3333/cloud-exam-system) | [Submission function](https://github.com/rushi-3333/cloud-exam-system/tree/main/supabase/functions/submit-exam) · TypeScript and Supabase |
 
-## About me
+## Beyond the code
 
-I’m studying **Computer Science and Engineering (Data Science)** at CMR Engineering College in Hyderabad. I expect to graduate in **June 2027**.
+I’ve represented my class since 2023 and helped run coding rounds for 250+ students. My team won first place at CMR’s national hackathon in September 2025.
 
-I use Java for problem solving, Python for data and AI projects, and React and Node.js for web development.
-
-**Open to software engineering internships** in Hyderabad, Bengaluru or remotely in India. [Connect with me on LinkedIn](https://www.linkedin.com/in/rushendra-smkm/).
+[Alunite](https://github.com/rushi-3333/Alunite) brings my interest in campus communities into software. Students and alumni can find each other, share opportunities and organize events.
